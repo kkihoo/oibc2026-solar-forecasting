@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solar-forecast"
+version = "1.0.0"
+description = "Two-group solar portfolio and day-ahead forecasting (OIBC 2026)"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.1", "pandas>=2.2", "scipy>=1.15", "lightgbm>=4.6", "scikit-learn>=1.6"]
+
+[project.optional-dependencies]
+network = ["torch>=2.5"]
+weather = ["eccodes>=2.40"]
+dev = ["pytest>=8", "matplotlib>=3.9"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

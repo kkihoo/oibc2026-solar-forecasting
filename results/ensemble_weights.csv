@@ -1,0 +1,9 @@
+member,model,weight_pct
+analog_gbm,"LightGBM, 유사일 특징",1.125
+analog_extra,"LightGBM extra_trees, 유사일 특징",3.375
+weather_gbm,"LightGBM, 외부 기상 특징",20.08125
+weather_extra,"LightGBM extra_trees, 외부 기상 특징",20.08125
+weather_cat,"CatBoost, 외부 기상 특징",13.3875
+group_loss,집합 손실 LightGBM,9.45
+site_network,발전소 신경망,22.5
+grid_network,GFS 신경망 8개 평균,10
